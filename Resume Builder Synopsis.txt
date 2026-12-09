@@ -97,3 +97,51 @@ plan combining a MERN-stack AI resume builder with mixed-methods
 evaluation of context-aware generation, role alignment, factual 
 grounding, and system responsiveness. It provides a clear foundation 
 for Semester III investigation and external viva examination.
+_________________________________________________________________________
+
+Viva:
+
+Q) What is the core research problem in your proposal beyond just building a web app?
+My research checks how giving proper user context to an AI improves its accuracy, 
+job-role match, and speed, instead of just using AI blindly.
+
+            OR IN HINDI
+
+Mera main research problem ye check karna hai ki agar hum AI ko user ka sahi 
+context dein, toh uske answers kitne accurate, role-specific aur fast hote hain, 
+bajay iske ki AI ko blindly use kiya jaye.
+
+Q) Why did you choose MERN Stack?
+Because MERN uses JavaScript throughout the stack, making development 
+easier and allowing the same language to be used for both frontend and backend.
+
+Q) What does MERN stand for?
+- M – MongoDB
+- E – Express.js
+- R – React.js
+- N – Node.js
+
+Q) Explain your project.
+AI Resume Builder developed using MERN Stack. Users can enter personal details, 
+education, skills, and experience. The data is stored in MongoDB and managed 
+through REST APIs built with Node.js and Express.js. The frontend was developed 
+using React.js.
+
+Q) What is React?
+React is a JavaScript library used to build fast, reusable, and interactive user interfaces.
+
+Q) What is Node.js?
+Node.js is a JavaScript runtime environment that allows JavaScript to run on the server side.
+
+Q) What is MongoDB?
+MongoDB is a NoSQL database that stores data in JSON-like documents.
+
+Q) What is Express.js?
+Express.js is a fast and minimal Node.js web framework used to build server-side 
+applications and APIs.
+
+Q) What are CRUD operations?
+- C – Create
+- R – Read
+- U – Update
+- D – Delete
