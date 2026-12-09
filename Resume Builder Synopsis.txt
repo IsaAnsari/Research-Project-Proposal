@@ -101,6 +101,17 @@ _________________________________________________________________________
 
 Viva:
 
+This project title describes a web-based software system that uses 
+artificial intelligence to automatically build tailored resumes and 
+score how well a candidate matches a specific job description.
+
+"Context-Aware Resume Generation" Meaning - Instead of just filling in a static 
+template, the AI understands the context of both the user’s background 
+(skills, experience, projects) and the target job.
+
+"Role-Alignment Evaluation" meaning - The system includes an analytical 
+engine that measures how closely a generated resume matches a target job description.
+
 Q) What is the core research problem in your proposal beyond just building a web app?
 My research checks how giving proper user context to an AI improves its accuracy, 
 job-role match, and speed, instead of just using AI blindly.
