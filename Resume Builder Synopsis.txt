@@ -1,0 +1,99 @@
+Title: Context-Aware Resume Generation and Role-Alignment 
+Evaluation Using a MERN-Stack AI Resume Builder
+
+Introduction:
+
+This research project proposes a MERN-stack web application 
+that streamlines the creation of role-aligned resumes using 
+context-aware AI, avoiding the time-consuming nature of manual 
+edits and the inaccuracies of generic AI tools. 
+
+The platform allows users to create, upload, customize, preview, 
+and securely share or download resumes from a centralized dashboard. 
+
+Developed for an M.Sc. Computer Science (Semester III) curriculum, 
+the project specifically evaluates context-aware content generation, 
+job-role alignment, and full-stack workflow performance.
+
+Objectives:
+
+1. To design and develop a full-stack web application using the 
+MERN stack for creating, editing, and managing structured resumes.
+2. To provide a user-friendly interface with authentication, a 
+personalized dashboard, and real-time live resume preview across 
+multiple templates.
+3. To integrate AI-assisted content enhancement for generating 
+and refining professional summaries and job experience descriptions.
+4. To enable users to upload an existing resume and extract or 
+enhance its content using AI workflows.
+5. To support dynamic template switching, theme color customization, 
+and one-click resume printing/downloading.
+
+Literature Review:
+
+The literature review spans three core areas: 
+(1) LLM reliability and evaluation (prompting, hallucination control, and LLM-as-a-Judge),
+(2) automated resume processing (parsing, skill extraction, and job matching), and 
+(3) MERN-stack web engineering.
+
+Recent studies—such as AutoScreen-FW (2026) and Vaishampayan (2025)—
+alongside broader surveys on context grounding, emphasize that while 
+LLMs are effective for resume matching, their outputs must be strictly 
+verified against source data for factuality rather than trusted solely 
+for fluent phrasing.
+
+Proposed Methodology:
+
+- Research Design: Combines quantitative metrics (latency, keyword 
+alignment, factual grounding) with qualitative checks (clarity, tone, 
+readability, usability).
+
+- Test Set & Participants: Compares baseline vs. context-aware AI 
+prompts using curated candidate profiles and job roles, optionally 
+reviewed by 15–30 student/job-seeker volunteers.
+
+- Data Collection & Evaluation: Relies on system latency logging, 
+rubric-based scoring (factuality and role alignment), structured 
+feedback, and artifact reviews.
+
+System Overview & Scope:
+
+The system features a React frontend (including a dashboard, 
+live-preview builder, and theme controls) connected to a 
+Node.js/Express and MongoDB backend, integrating AI text 
+enhancement and ImageKit image processing. 
+
+The project scope focuses on evaluating core workflows—such 
+as resume creation, AI enhancement, styling, link sharing—alongside 
+role-alignment, factuality, and latency metrics, while excluding 
+commercial job boards, hiring outcome guarantees, and large-scale 
+load testing.
+
+Advantages:
+
+- Combines resume creation, existing-resume upload/enhancement, 
+live preview, styling, and sharing in one MERN platform
+
+- Supports dynamic template switching, theme color customization, 
+and quick print/download
+
+- Enables controlled public or private sharing through a shareable live URL
+
+Limitations:
+
+- Outputs can vary or include unverified details if prompts or 
+source inputs lack clarity
+
+- External AI and media services introduce network latency and 
+third-party dependency
+
+- Public resume links require user awareness regarding visibility 
+and privacy
+
+Conclusion:
+
+This proposal establishes a structured M.Sc. Semester III research 
+plan combining a MERN-stack AI resume builder with mixed-methods 
+evaluation of context-aware generation, role alignment, factual 
+grounding, and system responsiveness. It provides a clear foundation 
+for Semester III investigation and external viva examination.
